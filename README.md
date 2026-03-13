@@ -23,5 +23,4 @@ h0wdy 4ggi35 wh00p
 
 Have a question you don't see here? Email your instructor!
 
-Based upon Dr. Keyser’s Original<br/>
 Revised Summer 2025 SNR
