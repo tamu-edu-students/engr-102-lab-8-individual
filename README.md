@@ -8,13 +8,13 @@ There is one deliverable for this individual assignment. Please submit the follo
 ## Leet Speak
 1337 (or leet) is an alternative alphabet used mostly on the internet that replaces certain letters with other characters, such as numbers. Write a program named `leet_speak.py` that takes as input from the user a string of text, converts the words to leet, and prints the converted text. **Your program must use a dictionary.**
 
-Use the following letter to number conversions in your program: `a > 4`, `e > 3`, `o > 0`, `s > 5`, `t > 7`
+Use the following letter to symbol conversions in your program: `a > @`, `b > 8`, `e > 3`, `o > 0`, `s > $`, `t > 7`
 
 Example output (using input `howdy aggies whoop`):
 ```
 Enter some text: howdy aggies whoop
 In leet speak, "howdy aggies whoop" is:
-h0wdy 4ggi35 wh00p
+h0wdy @ggi3$ wh00p
 ```
 
 
@@ -23,4 +23,4 @@ h0wdy 4ggi35 wh00p
 
 Have a question you don't see here? Email your instructor!
 
-Revised Summer 2025 SNR
+Revised Summer 2026 SNR
